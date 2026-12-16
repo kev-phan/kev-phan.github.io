@@ -67,7 +67,9 @@
   .experience-entry p { margin: .25rem 0 0; }
   .experience-entry small { display: block; color: var(--global-text-color-light); font-size: .9rem; }
   @media (max-width: 767px) {
-    .dated-row { flex-direction: column; }
+    .education-entry, .experience-entry, .illustrated-group { grid-template-columns: minmax(0, 1fr); }
+    .dated-row { flex-direction: column; align-items: flex-start; }
+    .dated-row > span { white-space: normal; }
     .education-entry li + li { margin-top: .5rem; }
   }
   .education-entry, .experience-entry {

@@ -215,6 +215,68 @@
   .news-figure img { display: block; width: 100%; height: auto; border-radius: .4rem; }
   .news-figure:hover img { outline: 2px solid var(--global-theme-color); }
   .publications [id] { scroll-margin-top: 6rem; }
+  @media (max-width: 767px) {
+    .profile:has(.about-contact) { max-width: 30rem; }
+    .about-contact {
+      grid-template-columns: minmax(0, 37%) minmax(0, 1fr);
+      gap: 0 1rem;
+      align-items: center;
+    }
+    /* The page heading already displays the name above this compact profile. */
+    .about-contact > strong { display: none; }
+    .about-portrait {
+      grid-area: 1 / 1 / 5 / 2;
+      margin: 0;
+      aspect-ratio: 3 / 4;
+    }
+    .about-portrait img { width: 100%; }
+    .about-contact > a {
+      grid-column: 2;
+      align-items: center;
+      min-height: 2.5rem;
+    }
+    .field-timeline {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 1rem;
+      font-size: .8rem;
+    }
+    .field-timeline li {
+      flex-direction: column;
+      text-align: center;
+      gap: .35rem;
+      padding-inline: .15rem;
+    }
+    .field-timeline li + li { padding-top: 0; }
+    .field-timeline li + li::before {
+      top: 1.375rem;
+      left: calc(-50% + 1.375rem);
+      width: calc(100% - 2.75rem);
+      height: 0;
+      border: 0;
+      border-top: 1px solid var(--global-theme-color);
+    }
+    .about-news ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+      gap: 1rem;
+    }
+    .about-news li + li { margin: 0; padding: 0; border: 0; }
+    .about-news :is(.news-figure, .news-preview) { margin-inline: auto; }
+    .publications .bibliography > li > .row {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .publications .bibliography .abbr {
+      flex-flow: row wrap;
+      align-items: center;
+    }
+    .publications .bibliography .abbr .badge {
+      width: auto;
+      max-width: 100%;
+      padding: .5em .65em;
+    }
+  }
   @media (min-width: 1120px) and (min-height: 66rem) {
     .about-news { position: sticky; top: 5rem; }
   }
