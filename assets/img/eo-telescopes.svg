@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1983 793">
+  <defs>
+    <linearGradient id="tube" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".55" stop-color="#d8eaff"/>
+      <stop offset="1" stop-color="#82a6dd"/>
+    </linearGradient>
+    <linearGradient id="cone">
+      <stop stop-color="#89ffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#53e4ff" stop-opacity=".12"/>
+    </linearGradient>
+    <g id="scope">
+      <path d="M-78 0H-44" stroke="#182957" stroke-width="16"/>
+      <rect x="-58" y="-14" width="110" height="28" rx="6" fill="url(#tube)"/>
+      <rect x="14" y="-21" width="70" height="42" rx="6" fill="url(#tube)"/>
+      <path d="M14-19V19M-33-14V14" stroke="#243d76" stroke-width="9"/>
+      <ellipse cx="84" rx="8" ry="20" fill="#1640a0" stroke="white" stroke-width="3"/>
+      <circle cy="12" r="12" fill="#253d72" stroke="#f6cd85" stroke-width="4"/>
+    </g>
+  </defs>
+  <path d="M410 601L450 515L490 585M450 515V593M1570 600L1610 528L1650 619M1610 528V609" stroke="#d2e4ff" stroke-width="11" fill="none"/>
+  <!-- Each beam follows the telescope's local x-axis to the satellite center. -->
+  <g transform="translate(450 501) rotate(-29.833)">
+    <path d="M84-4L644-92a92 92 0 0 1 0 184L84 4Z" fill="url(#cone)" stroke="#78eaff" stroke-width="3"/>
+    <use href="#scope"/>
+  </g>
+  <g transform="translate(1610 515) scale(-1 1) rotate(-47.502)">
+    <path d="M84-4L292-55a55 55 0 0 1 0 110L84 4Z" fill="url(#cone)" stroke="#78eaff" stroke-width="3"/>
+    <use href="#scope"/>
+  </g>
+</svg>

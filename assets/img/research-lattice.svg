@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 288" width="576" height="288" fill="none" stroke="#417eb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Staggered rows of research icons, with a star between each pair. -->
+  <g transform="translate(36 36) rotate(32)">
+    <path d="M-8-16C-8 0 8 0 8 16M8-16C8 0-8 0-8 16"/>
+    <path d="M-7-12H7M-5-8H5M-2-4H2M-2 4H2M-5 8H5M-7 12H7"/>
+  </g>
+  <g transform="translate(108 108)">
+    <path d="M-12-7 0-13 12 0 0 13-12 7 0-13M-12-7 0 13M-12 7 0 0-12-7M0 0H12" stroke-width="1.1"/>
+    <g fill="#417eb5">
+      <circle cx="-12" cy="-7" r="2"/><circle cx="-12" cy="7" r="2"/>
+      <circle cy="-13" r="2"/><circle r="2"/><circle cy="13" r="2"/><circle cx="12" r="2"/>
+    </g>
+  </g>
+  <g transform="translate(180 180)">
+    <path d="M0 1V15M-9 15 0 1 9 15"/>
+    <g transform="rotate(-28 0 -4)">
+      <path d="M-15-4H-11M-15-6V-2M-4-7H-11V-1H-4M-4-9H13V1H-4ZM10-9V1M13-11V3"/>
+    </g>
+  </g>
+  <g transform="translate(252 252) rotate(-32)">
+    <circle r="8"/><path d="M-8-3C-25 0-13 5 0 5S25 0 8-3"/>
+    <circle cx="15" cy="-1" r="2" fill="#417eb5"/>
+  </g>
+  <!-- Microscope -->
+  <g transform="translate(324 36)">
+    <path d="M-12 14h24M-10 6H4M-4 6v4M-9 14l3-4h8a10 10 0 0 0 2-20"/>
+    <g transform="rotate(28)">
+      <path d="M-6-12h7V0h-7zM-5-15h5M-2.5-15v3M-4 0v3h3V0"/>
+    </g>
+    <circle cx="6" cy="-6" r="2"/>
+  </g>
+  <!-- Vietnamese folding fan -->
+  <g transform="translate(396 108) rotate(12)">
+    <path d="M0 11-16-3Q0-21 16-3ZM-11 1Q0-11 11 1"/>
+    <path d="M-10-8 0 11 10-8M-4-11 0 11 4-11" stroke-width="1.1"/>
+    <path d="M0 11q4 0 4 4m-2 1 2-1 2 1"/>
+  </g>
+  <!-- Satellite -->
+  <g transform="translate(468 180) rotate(-32)">
+    <rect x="-4" y="-4" width="8" height="12" rx="1.5"/>
+    <path d="M-7 2h3M4 2h3M-17-2h10v8h-10zM7-2h10v8H7z"/>
+    <path d="M-12-2v8M12-2v8M-17 2h10M7 2h10" stroke-width="1"/>
+    <path d="M0-4v-2M-5-11a5 5 0 0 0 10 0ZM0-11v-3"/>
+    <circle cy="-14" r="1" fill="#417eb5"/>
+  </g>
+  <!-- Lotus -->
+  <g transform="translate(540 252)">
+    <path d="M0 10Q-11 1 0-13Q11 1 0 10Z"/>
+    <path d="M-5-3-12-7Q-13 7 0 10Q13 7 12-7L5-3"/>
+    <path d="M-11 1-16 0Q-13 12 0 10Q13 12 16 0L11 1"/>
+  </g>
+  <path id="stars" d="M180 31v10m-5-5h10M252 103v10m-5-5h10M36 175v10m-5-5h10M108 247v10m-5-5h10"/>
+  <use href="#stars" x="288"/>
+</svg>
